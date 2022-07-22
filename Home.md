@@ -1,11 +1,6 @@
 # Primeiros passos:
-1) Baixe o cliente e servidor disponíveis nos releases
-```
-https://github.com/OpenSourceCommunityBrasil/Aegys-Acesso-Remoto/releases
-```
-2) Configure o Servidor e idioma do acesso remoto:
+1) Configurar o Servidor:
+Se você precisar usar um servidor próprio, siga [esse link]() senão basta usar algum dos servidores públicos disponíveis no próximo item.
 
-![image](https://user-images.githubusercontent.com/26689802/178857315-a78f888c-73b2-4b03-8a47-b63d41bc651c.png)
-![image](https://user-images.githubusercontent.com/26689802/178857323-6b65a0b7-7ab4-4641-9066-330b5cce2cc2.png)
-
-3) Se tudo tiver corretamente configurado, deverá aparecer seu ID e senha na tela principal
+2) Configurar o Cliente:
+Pra utilizarmos o Aegys, precisamos fazer alguns ajutes antes, clique [aqui](https://github.com/OpenSourceCommunityBrasil/Aegys-Acesso-Remoto/wiki/Configurar-Cliente) pra saber mais
