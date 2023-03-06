@@ -16,5 +16,5 @@ https://github.com/OpenSourceCommunityBrasil/Aegys-Acesso-Remoto/releases
 "O antivírus reclamou de um arquivo aqui e meu aegys não abre"
 - O executável RunAsSystem, que vai embarcado com a aplicação que é usado para resolver problemas de UAC no Windows, é o arquivo que os antivírus acusam como malicioso, basta permitir ele no antivírus e rodar novamente a aplicação que vai funcionar.
 
-"Meu servidor não roda na porta 3898 o que fazer?"
+"Meu servidor não roda na porta `9092` o que fazer?"
 - Precisa trocar a porta manualmente na uConstants e recompilar o cliente e servidor pra conseguir usar uma porta diferente.
